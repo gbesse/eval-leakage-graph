@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Repérer les composantes de données qui contaminent un découpage d’évaluation', 'en': 'Find data components contaminating an evaluation split', 'es': 'Encontrar componentes de datos que contaminan una división de evaluación'}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eval-leakage-graph"
+version = "0.1.0a1"
+description = "FR: Repérer les composantes de données qui contaminent un découpage d’évaluation | EN: Find data components contaminating an evaluation split | ES: Encontrar componentes de datos que contaminan una división de evaluación"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+eval-leakage-graph = "eval_leakage_graph.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["eval_leakage_graph*"]
