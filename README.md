@@ -73,3 +73,12 @@ Pruebas de dominio, casos límite e interfaz FR/EN/ES. CI prueba Python 3.11/3.1
 
 - https://github.com/gbesse/temporal-leakage-split
 - https://slsa.dev/spec/v1.2/provenance
+
+
+## Mise à jour / Update / Actualización
+
+Le rapport conserve toutes les composantes et borne à 200 les chemins témoins, avec décompte des couples omis.
+
+Bound the number of split-pair witness paths to 200. The report retains every component and counts omitted pairs.
+
+Limitar a 200 las rutas testigo entre pares de particiones. El informe conserva todos los componentes y cuenta los pares omitidos.
